@@ -30,7 +30,7 @@ fun BottomAppBar(modifier: Modifier = Modifier) {
                 painter = painterResource(id = R.drawable.ic_menu_selected),
                 contentDescription = null
             )
-            // Changed "Меню" to "Menu"
+
             Text(text = "Menu", color = Color(ContextCompat.getColor(context, R.color.selected_Nav_Bar_Text)))
         }
         Spacer(modifier = Modifier.weight(1f))
@@ -40,7 +40,7 @@ fun BottomAppBar(modifier: Modifier = Modifier) {
                 painter = painterResource(id = R.drawable.ic_profile_not_selected),
                 contentDescription = null
             )
-            // Changed "Профиль" to "Profile"
+
             Text(text = "Profile",color = Color(ContextCompat.getColor(context, R.color.not_Selected_Nav_Bar_Text)))
         }
         Spacer(modifier = Modifier.weight(1f))
@@ -50,7 +50,7 @@ fun BottomAppBar(modifier: Modifier = Modifier) {
                 painter = painterResource(id = R.drawable.ic_card_not_selected),
                 contentDescription = null
             )
-            // Changed "Корзина" to "Cart"
+
             Text(text = "Cart",color = Color(ContextCompat.getColor(context, R.color.not_Selected_Nav_Bar_Text)))
         }
         Spacer(modifier = Modifier.weight(1f))
